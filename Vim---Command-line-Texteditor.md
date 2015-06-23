@@ -24,7 +24,7 @@ This is the mode vim starts in. In order to get back to this mode from one of th
 
 `:set number` shows line numbers in the left margin.
 
-_loaded numbers_ A very useful thing you can do in normal mode is to enter a number with the number keys (not on the `:` command line) before entering insert or visual mode in order to repeat the insert- or visual action the specified number of times. As an example, if you want to highlight the first 1000 characters of the file, place the marker at the start of the file, write `1000` in normal mode then press `v` and then the right arrow. This function can also be used with the insert mode to repeat something you write specified number of times after exiting insert mode by pressing "esc"
+_loaded numbers_ A very useful thing you can do in normal mode is to enter a number with the number keys (not on the `:` command line) before entering insert or visual mode in order to repeat the insert- or visual action the specified number of times. As an example, if you want to highlight the first 1000 characters of the file, place the marker at the start of the file, write `1000` in normal mode then press `v` and then the right arrow key. This function can also be used with the insert mode to repeat something you write specified number of times after exiting insert mode by pressing `esc`
 
 `/` searches the document for a pattern that you enter after the `/`
 
