@@ -34,5 +34,5 @@ _loaded numbers_ A very useful thing you can do in normal mode is to enter a num
 Press `i` in normal mode to entering the insert mode. You will see `-- INSERT --` written at the bottom left of the screen when in insert mode. Insert mode is for editing the contents of the text document, like any other text editor.  When you are done editing, push `esc`  
 
 ###Visual mode
-Press "v" to enter visual mode. Your will see `-- VISUAL --` written at the bottom left of the screen when in visual mode. It is used for highlighting text, so that you can remove or cut/copy/paste larger chunks of text. Navigate your cursor with the arrow keys to modify the highlighted area or enter vim with a "loaded number"
+Press `v` to enter visual mode. Your will see `-- VISUAL --` written at the bottom left of the screen when in visual mode. It is used for highlighting text, so that you can remove or cut/copy/paste larger chunks of text. Navigate your cursor with the arrow keys to modify the highlighted area or enter vim with a "loaded number"
   
