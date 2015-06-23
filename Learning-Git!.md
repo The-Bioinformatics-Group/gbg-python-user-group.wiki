@@ -15,13 +15,19 @@ You can edit any files on your local copy of the github directory. If you want t
 
 Create a new branch:  
 
-    git checkout -b nameofbranch  
+    git branch nameofbranch  
+
+or
+
+    git checkout -b nameofbranch
+
+to create a branch and switch to it immediately.
 
 Switch to a specific branch:  
 
     git checkout nameofbranch  
 
-Check, which branch you are currently on:  
+To check which branch you are currently on (marked by an *):  
 
     git branch  
 
@@ -32,7 +38,7 @@ You can now work on the files that you have downloaded from Github. After you sa
 Any changes that are committed will be saved to your current branch. You can now upload them to Github:  
     git push  
 
-If you want to save your commits to the master branch, you will need to join your branch with the master branch. For this purpose you must connect back to the master branch:  
+If you want to save your commits to the master branch, you will need to join your branch with the master branch. For this purpose you must go back to the master branch:  
 
     git checkout master  
 
