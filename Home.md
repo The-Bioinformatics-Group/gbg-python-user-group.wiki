@@ -5,5 +5,5 @@ Welcome to the gbg-python-user-group wiki!
 * [Learn git branching](http://pcottle.github.io/learnGitBranching/) [game]
 
 ### Vim
-* [Vim Command line Texteditor](https://github.com/mtop/gbg-python-user-group/wiki/Vim---Command-line-Texteditor)
+* [Vim Command line Texteditor](https://github.com/mtop/gbg-python-user-group/wiki/Vim---Command-line-Texteditor) [Tutorial]
 * [VIM like a pro](http://vim-adventures.com/) [game]
