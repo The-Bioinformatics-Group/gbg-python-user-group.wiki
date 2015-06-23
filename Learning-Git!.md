@@ -13,19 +13,19 @@ Download latest changes (update):
 
 You can edit any files on your local copy of the github directory. If you want to upload your changes you will have to go through the following steps. It is good practice and very important to create a personal branch on which you work and save your changes. If you want to apply those changes to the main branch (master) you can merge your branch with the master branch. This procedure avoids conflicting edits, which occur when multiple people work on the same document in parallel.  
 
-Create a new branch:  
+Create a new branch (exchange <nameOfNewBranch> with an informativ name for this new branch of the code):  
 
-    git branch nameofbranch  
+    git branch <nameOfNewBranch>
 
 or
 
-    git checkout -b nameofbranch
+    git checkout -b <nameOfNewBranch>
 
 to create a branch and switch to it immediately.
 
 Switch to a specific branch:  
 
-    git checkout nameofbranch  
+    git checkout <nameOfNewBranch>
 
 To check which branch you are currently on (marked by an *):  
 
@@ -44,6 +44,6 @@ If you want to save your commits to the master branch, you will need to join you
 
 Now join your local branch to master:  
 
-    git merge nameofbranch  
+    git merge <nameOfNewBranch> 
 
 Now you need to commit and push again in order for your changes to show in the main document of the master branch.  
