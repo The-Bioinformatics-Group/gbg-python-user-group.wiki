@@ -5,4 +5,4 @@ Welcome to the gbg-python-user-group wiki!
 
 ### Vim
 * [Vim Command line Texteditor](https://github.com/mtop/gbg-python-user-group/wiki/Vim---Command-line-Texteditor)
-* [VIM like a pro [game]](http://vim-adventures.com/)
+* [VIM like a pro](http://vim-adventures.com/) [game]
