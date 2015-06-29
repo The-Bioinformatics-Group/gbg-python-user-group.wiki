@@ -35,5 +35,7 @@ Press `i` in normal mode to entering the insert mode. You will see `-- INSERT --
 
 ###Visual mode
 Press `v` to enter visual mode. Your will see `-- VISUAL --` written at the bottom left of the screen when in visual mode. It is used for highlighting text, row by row, so that you can remove or cut/copy/paste larger chunks of text. Navigate your cursor with the arrow keys to modify the highlighted area or enter vim with a "loaded number". 
+
+For simple copy-paste functionality, Vim uses the terms "yank" and "put". Hotkeys for this are `y` and `p`.
+
 An interesting feature in vim is "visual block", accessed by typing `ctrl-v`, that can be used for selecting a block of text from a files. This can be useful for e.g. deleting characters 3-6 on rows 14-21, or when copying a column of text from a tab-separated file. 
-  
