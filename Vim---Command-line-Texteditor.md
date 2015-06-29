@@ -7,7 +7,7 @@ In vim you can navigate through the lines with the arrow-keys on your keyboard. 
   
 ##Vim modes
 
-In vim, you enter different modes i order to do different things. The most commonly used are:
+In vim, you enter different modes in order to do different things. The most commonly used are:
 
 ###Normal mode
 
