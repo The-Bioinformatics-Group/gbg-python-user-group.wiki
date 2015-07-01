@@ -11,3 +11,4 @@ Suggested reading for those who would like to learn python programming from scra
 * _Sometimes python runs to slow for the application you are building. This book explains different methods for making your code run faster._
 
 [Bioinformatics Programming Using Python: Practical Programming for Biological Data](http://www.amazon.com/Bioinformatics-Programming-Using-Python-Biological/dp/059615450X/ref=sr_1_1?ie=UTF8&qid=1435739545&sr=8-1&keywords=Bioinformatics+Programming+Using+Python&pebp=1435739589363&perid=1TBXQEAA94VN9V0QE0TF)
+* _Examples of how to use python3 to do bioinformatics. This book is a few years old (published in 2009) but I think it could still be relevant for many bioinformaticians._
