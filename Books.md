@@ -2,7 +2,9 @@ Suggested reading for those who would like to learn python programming from scra
 
 # Introduction to python
 
-(please expand)
+[Think Python](https://github.com/openmac/thinkpython/blob/master/thinkpython.epub)
+
+* _Free ebook in .epub format which contains explanations, glossaries and problems to solve._
 
 # Specific topics
 
