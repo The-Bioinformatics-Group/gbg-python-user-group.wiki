@@ -4,11 +4,8 @@ Suggested reading for those who would like to learn python programming from scra
 
 [Think Python: How to Think Like a Computer Scientist](http://www.greenteapress.com/thinkpython/)
 
-This book is good place to start if you are new to programming and python. It os published under the [Creative Commons Attribution-NonCommercial 3.0 Unported License](http://creativecommons.org/licenses/by-nc/3.0/) and is available for download in 
+This book is good place to start if you are new to programming and python. It os published under the [Creative Commons Attribution-NonCommercial 3.0 Unported License](http://creativecommons.org/licenses/by-nc/3.0/) and is available for download in [PDF](http://www.greenteapress.com/thinkpython/thinkpython.pdf) and [epub](https://github.com/openmac/thinkpython) format, as well as in paperback from the link above.
 
-[Think Python](https://github.com/openmac/thinkpython/blob/master/thinkpython.epub)
-
-* _Free ebook in .epub format which contains explanations, glossaries and problems to solve._
 
 # Specific topics
 
