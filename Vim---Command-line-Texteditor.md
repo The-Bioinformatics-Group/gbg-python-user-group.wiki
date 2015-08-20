@@ -16,7 +16,7 @@ This is the mode vim starts in. In order to get back to this mode from one of th
 `:` to enter command line
 `esc` cancels out of the command line
 
-`:wq`,  `w` to write (save) and `q` to quit and `enter` to execute. Alternately, `:x` will save and exit in one command. `:q!` will quit without saving. Instantly.
+`:wq`,  `w` to write (save) and `q` to quit and `enter` to execute. Alternately, `:x` or `ZZ` will save and exit in one command. `:q!` will quit without saving. Instantly.
 
 `dd` deletes the current line
 
