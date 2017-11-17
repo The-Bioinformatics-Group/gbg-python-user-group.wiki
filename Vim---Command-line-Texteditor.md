@@ -31,9 +31,11 @@ _loaded numbers_ A very useful thing you can do in normal mode is to enter a num
 `:%s/x/y/g` search and replace. Works like "sed" on the shell command line. Searches the document for `x` and replaces it with `y`, `g`lobally. To give confirmation before changing, use `gc` instead of `g`.
 
 ###Insert mode
+
 Press `i` in normal mode to entering the insert mode. You will see `-- INSERT --` written at the bottom left of the screen when in insert mode. Insert mode is for editing the contents of the text document, like any other text editor.  When you are done editing, push `esc`  
 
 ###Visual mode
+
 Press `v` to enter visual mode. Your will see `-- VISUAL --` written at the bottom left of the screen when in visual mode. It is used for highlighting text, row by row, so that you can remove or cut/copy/paste larger chunks of text. Navigate your cursor with the arrow keys to modify the highlighted area or enter vim with a "loaded number". 
 
 For simple copy-paste functionality, Vim uses the terms "yank" and "put". Hotkeys for this are `y` and `p`.
